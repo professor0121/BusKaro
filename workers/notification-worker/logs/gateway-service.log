@@ -1,0 +1,30 @@
+{"level":30,"time":"2026-06-22T03:50:24.967Z","service":"gateway-service","pid":10120,"msg":"Notification worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T03:50:24.973Z","service":"gateway-service","pid":10120,"eventType":"BOOKING_CREATED","traceId":"trace-999","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T03:50:24.974Z","service":"gateway-service","pid":10120,"traceId":"trace-999","bookingId":"book_abc","msg":"[EMAIL SENT] recipient: user_user_123@example.com, body: Booking created successfully for user user_123"}
+{"level":30,"time":"2026-06-22T03:50:24.975Z","service":"gateway-service","pid":10120,"eventType":"PAYMENT_COMPLETED","traceId":"trace-888","msg":"Received Kafka event: PAYMENT_COMPLETED"}
+{"level":30,"time":"2026-06-22T03:50:24.990Z","service":"gateway-service","pid":10120,"traceId":"trace-888","paymentId":"pay_xyz","msg":"[SMS SENT] recipient: phone_user_123, body: Payment transaction tx_555 confirmed for booking book_abc"}
+{"level":30,"time":"2026-06-22T04:38:02.192Z","service":"gateway-service","pid":11280,"msg":"Notification worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T04:38:02.204Z","service":"gateway-service","pid":11280,"eventType":"BOOKING_CREATED","traceId":"trace-999","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T04:38:02.204Z","service":"gateway-service","pid":11280,"traceId":"trace-999","bookingId":"book_abc","msg":"[EMAIL SENT] recipient: user_user_123@example.com, body: Booking created successfully for user user_123"}
+{"level":30,"time":"2026-06-22T04:38:02.208Z","service":"gateway-service","pid":11280,"eventType":"PAYMENT_COMPLETED","traceId":"trace-888","msg":"Received Kafka event: PAYMENT_COMPLETED"}
+{"level":30,"time":"2026-06-22T04:38:02.209Z","service":"gateway-service","pid":11280,"traceId":"trace-888","paymentId":"pay_xyz","msg":"[SMS SENT] recipient: phone_user_123, body: Payment transaction tx_555 confirmed for booking book_abc"}
+{"level":30,"time":"2026-06-22T04:44:03.186Z","service":"gateway-service","pid":24064,"msg":"Notification worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T04:44:03.197Z","service":"gateway-service","pid":24064,"eventType":"BOOKING_CREATED","traceId":"trace-999","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T04:44:03.197Z","service":"gateway-service","pid":24064,"traceId":"trace-999","bookingId":"book_abc","msg":"[EMAIL SENT] recipient: user_user_123@example.com, body: Booking created successfully for user user_123"}
+{"level":30,"time":"2026-06-22T04:44:03.200Z","service":"gateway-service","pid":24064,"eventType":"PAYMENT_COMPLETED","traceId":"trace-888","msg":"Received Kafka event: PAYMENT_COMPLETED"}
+{"level":30,"time":"2026-06-22T04:44:03.200Z","service":"gateway-service","pid":24064,"traceId":"trace-888","paymentId":"pay_xyz","msg":"[SMS SENT] recipient: phone_user_123, body: Payment transaction tx_555 confirmed for booking book_abc"}
+{"level":30,"time":"2026-06-22T04:50:27.033Z","service":"gateway-service","pid":14160,"msg":"Notification worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T04:50:27.049Z","service":"gateway-service","pid":14160,"eventType":"BOOKING_CREATED","traceId":"trace-999","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T04:50:27.049Z","service":"gateway-service","pid":14160,"traceId":"trace-999","bookingId":"book_abc","msg":"[EMAIL SENT] recipient: user_user_123@example.com, body: Booking created successfully for user user_123"}
+{"level":30,"time":"2026-06-22T04:50:27.051Z","service":"gateway-service","pid":14160,"eventType":"PAYMENT_COMPLETED","traceId":"trace-888","msg":"Received Kafka event: PAYMENT_COMPLETED"}
+{"level":30,"time":"2026-06-22T04:50:27.051Z","service":"gateway-service","pid":14160,"traceId":"trace-888","paymentId":"pay_xyz","msg":"[SMS SENT] recipient: phone_user_123, body: Payment transaction tx_555 confirmed for booking book_abc"}
+{"level":30,"time":"2026-06-22T04:52:47.153Z","service":"gateway-service","pid":15688,"msg":"Notification worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T04:52:47.161Z","service":"gateway-service","pid":15688,"eventType":"BOOKING_CREATED","traceId":"trace-999","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T04:52:47.161Z","service":"gateway-service","pid":15688,"traceId":"trace-999","bookingId":"book_abc","msg":"[EMAIL SENT] recipient: user_user_123@example.com, body: Booking created successfully for user user_123"}
+{"level":30,"time":"2026-06-22T04:52:47.164Z","service":"gateway-service","pid":15688,"eventType":"PAYMENT_COMPLETED","traceId":"trace-888","msg":"Received Kafka event: PAYMENT_COMPLETED"}
+{"level":30,"time":"2026-06-22T04:52:47.164Z","service":"gateway-service","pid":15688,"traceId":"trace-888","paymentId":"pay_xyz","msg":"[SMS SENT] recipient: phone_user_123, body: Payment transaction tx_555 confirmed for booking book_abc"}
+{"level":30,"time":"2026-06-22T05:05:07.124Z","service":"gateway-service","pid":13168,"msg":"Notification worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T05:05:07.137Z","service":"gateway-service","pid":13168,"eventType":"BOOKING_CREATED","traceId":"trace-999","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T05:05:07.137Z","service":"gateway-service","pid":13168,"traceId":"trace-999","bookingId":"book_abc","msg":"[EMAIL SENT] recipient: user_user_123@example.com, body: Booking created successfully for user user_123"}
+{"level":30,"time":"2026-06-22T05:05:07.139Z","service":"gateway-service","pid":13168,"eventType":"PAYMENT_COMPLETED","traceId":"trace-888","msg":"Received Kafka event: PAYMENT_COMPLETED"}
+{"level":30,"time":"2026-06-22T05:05:07.139Z","service":"gateway-service","pid":13168,"traceId":"trace-888","paymentId":"pay_xyz","msg":"[SMS SENT] recipient: phone_user_123, body: Payment transaction tx_555 confirmed for booking book_abc"}

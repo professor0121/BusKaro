@@ -1,0 +1,24 @@
+{
+  "name": "buskaro-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "workers/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "start": "npm run start --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "db:init": "npm run db:init --workspace=auth-service",
+    "admin:promote": "npm run admin:promote --workspace=auth-service --",
+    "admin:create": "npm run admin:create --workspace=auth-service --"
+
+
+
+  }
+}

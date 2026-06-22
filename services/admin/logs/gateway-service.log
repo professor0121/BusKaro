@@ -1,0 +1,2 @@
+{"level":30,"time":"2026-06-22T03:51:37.637Z","service":"gateway-service","pid":6288,"port":3007,"msg":"Admin service started successfully"}
+{"level":40,"time":"2026-06-22T03:52:11.036Z","service":"gateway-service","pid":6288,"msg":"SIGINT received — shutting down gracefully"}

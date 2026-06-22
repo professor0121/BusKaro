@@ -1,0 +1,18 @@
+{"level":30,"time":"2026-06-22T03:50:27.320Z","service":"gateway-service","pid":18888,"msg":"Payment worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T03:50:27.338Z","service":"gateway-service","pid":18888,"eventType":"BOOKING_CREATED","traceId":"trace-111","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T03:50:27.338Z","service":"gateway-service","pid":18888,"traceId":"trace-111","bookingId":"book_99","amount":15,"msg":"[PAYMENT CAPTURED] Captured charge of $15 for booking book_99"}
+{"level":30,"time":"2026-06-22T04:38:06.041Z","service":"gateway-service","pid":25972,"msg":"Payment worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T04:38:06.077Z","service":"gateway-service","pid":25972,"eventType":"BOOKING_CREATED","traceId":"trace-111","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T04:38:06.078Z","service":"gateway-service","pid":25972,"traceId":"trace-111","bookingId":"book_99","amount":15,"msg":"[PAYMENT CAPTURED] Captured charge of $15 for booking book_99"}
+{"level":30,"time":"2026-06-22T04:44:05.106Z","service":"gateway-service","pid":22840,"msg":"Payment worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T04:44:05.116Z","service":"gateway-service","pid":22840,"eventType":"BOOKING_CREATED","traceId":"trace-111","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T04:44:05.116Z","service":"gateway-service","pid":22840,"traceId":"trace-111","bookingId":"book_99","amount":15,"msg":"[PAYMENT CAPTURED] Captured charge of $15 for booking book_99"}
+{"level":30,"time":"2026-06-22T04:50:29.038Z","service":"gateway-service","pid":21172,"msg":"Payment worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T04:50:29.047Z","service":"gateway-service","pid":21172,"eventType":"BOOKING_CREATED","traceId":"trace-111","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T04:50:29.047Z","service":"gateway-service","pid":21172,"traceId":"trace-111","bookingId":"book_99","amount":15,"msg":"[PAYMENT CAPTURED] Captured charge of $15 for booking book_99"}
+{"level":30,"time":"2026-06-22T04:52:48.738Z","service":"gateway-service","pid":11732,"msg":"Payment worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T04:52:48.749Z","service":"gateway-service","pid":11732,"eventType":"BOOKING_CREATED","traceId":"trace-111","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T04:52:48.749Z","service":"gateway-service","pid":11732,"traceId":"trace-111","bookingId":"book_99","amount":15,"msg":"[PAYMENT CAPTURED] Captured charge of $15 for booking book_99"}
+{"level":30,"time":"2026-06-22T05:05:09.389Z","service":"gateway-service","pid":20832,"msg":"Payment worker started and waiting for Kafka events..."}
+{"level":30,"time":"2026-06-22T05:05:09.397Z","service":"gateway-service","pid":20832,"eventType":"BOOKING_CREATED","traceId":"trace-111","msg":"Received Kafka event: BOOKING_CREATED"}
+{"level":30,"time":"2026-06-22T05:05:09.397Z","service":"gateway-service","pid":20832,"traceId":"trace-111","bookingId":"book_99","amount":15,"msg":"[PAYMENT CAPTURED] Captured charge of $15 for booking book_99"}
